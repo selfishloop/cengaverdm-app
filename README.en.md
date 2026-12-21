@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Version 0.6.0 beta 2" src="https://img.shields.io/badge/version-0.6.0%20beta%202-257de0?style=for-the-badge"></a>
+  <a href="../../releases/latest"><img alt="Version 0.6.0 beta 3" src="https://img.shields.io/badge/version-0.6.0%20beta%203-257de0?style=for-the-badge"></a>
   <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0a4a7a?style=for-the-badge">
   <img alt="Interface in English and Turkish" src="https://img.shields.io/badge/interface-English%20%7C%20T%C3%BCrk%C3%A7e-7a4dff?style=for-the-badge">
 </p>
@@ -51,6 +51,7 @@ With a 16 GiB file the two engines were equal, because the disk sets the limit t
 
 1. Download `win-x64.zip` from the [latest release](../../releases/latest) and extract it to a folder.
 2. Start `CengaverDM.App.exe`. Nothing else needs to be installed; `yt-dlp` and `ffmpeg` are included.
+3. For the browser extension: **Settings > Browser > Add extension**.
 
 Windows 10 (1809) or later, 64-bit. The app is not signed, so Windows may show a warning at the first start.
 
@@ -60,7 +61,7 @@ Windows 10 (1809) or later, 64-bit. The app is not signed, so Windows may show a
 
 ## Browser extension
 
-The Edge extension is being prepared. It will work with the next version of the app (beta 3); do not use it with beta 2.
+The extension comes with the app and works in Edge and Chrome. The Edge store version is being prepared.
 
 ## Privacy
 
