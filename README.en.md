@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Version 0.6.0 beta 3" src="https://img.shields.io/badge/version-0.6.0%20beta%203-257de0?style=for-the-badge"></a>
+  <a href="../../releases/latest"><img alt="Version 0.6.0 beta 4" src="https://img.shields.io/badge/version-0.6.0%20beta%204-257de0?style=for-the-badge"></a>
   <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0a4a7a?style=for-the-badge">
   <img alt="Interface in English and Turkish" src="https://img.shields.io/badge/interface-English%20%7C%20T%C3%BCrk%C3%A7e-7a4dff?style=for-the-badge">
 </p>
