@@ -6,6 +6,7 @@
   <a href="../../releases/latest"><img alt="Version 0.6.0 beta 4" src="https://img.shields.io/badge/version-0.6.0%20beta%204-257de0?style=for-the-badge"></a>
   <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0a4a7a?style=for-the-badge">
   <img alt="Interface in English and Turkish" src="https://img.shields.io/badge/interface-English%20%7C%20T%C3%BCrk%C3%A7e-7a4dff?style=for-the-badge">
+  <a href="https://microsoftedge.microsoft.com/addons/detail/cengaverdm-link-catcher/nhbgnjbdlamjbigifbcmodjfndcanbkc"><img alt="On Edge Add-ons" src="https://img.shields.io/badge/Edge-add--on-0078d4?style=for-the-badge&logo=microsoftedge&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -61,7 +62,7 @@ Windows 10 (1809) or later, 64-bit. The app is not signed, so Windows may show a
 
 ## Browser extension
 
-The extension comes with the app and works in Edge and Chrome. The Edge store version is being prepared.
+In Edge, install the extension from the [Edge Add-ons store](https://microsoftedge.microsoft.com/addons/detail/cengaverdm-link-catcher/nhbgnjbdlamjbigifbcmodjfndcanbkc). The extension also comes with the app and works in Chrome too.
 
 ## Privacy
 

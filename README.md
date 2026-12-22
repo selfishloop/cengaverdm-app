@@ -6,6 +6,7 @@
   <a href="../../releases/latest"><img alt="Sürüm 0.6.0 beta 4" src="https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.6.0%20beta%204-257de0?style=for-the-badge"></a>
   <img alt="Windows 10 ve 11, 64 bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0a4a7a?style=for-the-badge">
   <img alt="Arayüz Türkçe ve İngilizce" src="https://img.shields.io/badge/aray%C3%BCz-T%C3%BCrk%C3%A7e%20%7C%20English-7a4dff?style=for-the-badge">
+  <a href="https://microsoftedge.microsoft.com/addons/detail/cengaverdm-link-catcher/nhbgnjbdlamjbigifbcmodjfndcanbkc"><img alt="Edge Eklentileri mağazasında" src="https://img.shields.io/badge/Edge-eklentisi-0078d4?style=for-the-badge&logo=microsoftedge&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -89,7 +90,7 @@ Windows 10 (1809) ya da üstü, 64 bit gerekir. Uygulama imzalı olmadığı iç
 
 ## Tarayıcı eklentisi
 
-Eklenti uygulamayla birlikte gelir ve Edge ile Chrome'da çalışır. Edge mağazası sürümü hazırlanıyor.
+Edge'de eklentiyi [Edge Eklentileri mağazasından](https://microsoftedge.microsoft.com/addons/detail/cengaverdm-link-catcher/nhbgnjbdlamjbigifbcmodjfndcanbkc) kurabilirsin. Eklenti uygulamayla birlikte de gelir ve Chrome'da da çalışır.
 
 ## Gizlilik
 
