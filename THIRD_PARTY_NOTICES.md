@@ -18,6 +18,10 @@ The release zip also contains separate programs that CengaverDM starts when it n
 | `ffmpeg.exe`, `ffprobe.exe` | N-123477-g5640bd3a4f-20260314 | GPL-3.0-or-later ([text](licenses/GPL-3.0.txt)) | [FFmpeg at 5640bd3a4f](https://github.com/FFmpeg/FFmpeg/tree/5640bd3a4f), [build scripts and library versions](https://github.com/FFmpeg-Builds/FFmpeg-Builds) |
 | `yt-dlp.exe` | 2026.12.12 | Unlicense; the packaged program also contains GPL-3.0-or-later parts | [yt-dlp 2026.12.12](https://github.com/yt-dlp/yt-dlp/tree/2026.12.12) |
 
+## Velopack
+
+Installing and updating uses [Velopack](https://github.com/velopack/velopack) 1.2.161 (MIT), copyright © Velopack Ltd.
+
 ## Modified libtorrent
 
 The libtorrent in this DLL is **not** the unmodified upstream release. It is built from the vcpkg port with one

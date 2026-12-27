@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Version 0.6.0 beta 4" src="https://img.shields.io/badge/version-0.6.0%20beta%204-257de0?style=for-the-badge"></a>
+  <a href="../../releases/latest"><img alt="Version 0.6.0 beta 5" src="https://img.shields.io/badge/version-0.6.0%20beta%205-257de0?style=for-the-badge"></a>
   <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0a4a7a?style=for-the-badge">
   <img alt="Interface in English and Turkish" src="https://img.shields.io/badge/interface-English%20%7C%20T%C3%BCrk%C3%A7e-7a4dff?style=for-the-badge">
   <a href="https://microsoftedge.microsoft.com/addons/detail/cengaverdm-link-catcher/nhbgnjbdlamjbigifbcmodjfndcanbkc"><img alt="On Edge Add-ons" src="https://img.shields.io/badge/Edge-add--on-0078d4?style=for-the-badge&logo=microsoftedge&logoColor=white"></a>
@@ -50,15 +50,18 @@ With a 16 GiB file the two engines were equal, because the disk sets the limit t
 
 ## Install
 
-1. Download `win-x64.zip` from the [latest release](../../releases/latest) and extract it to a folder.
-2. Start `CengaverDM.App.exe`. Nothing else needs to be installed; `yt-dlp` and `ffmpeg` are included.
+1. Download the file ending in `win-Setup.exe` from the [latest release](../../releases/latest).
+2. Run it; the app is installed and opens. Nothing else needs to be installed; `yt-dlp` and `ffmpeg` are included.
 3. For the browser extension: **Settings > Browser > Add extension**.
 
 Windows 10 (1809) or later, 64-bit. The app is not signed, so Windows may show a warning at the first start.
 
+The app tells you about a new version and updates itself if you want it to. To use it without installing, extract
+`win-x64.zip` to a folder and start `CengaverDM.App.exe`; that copy does not update itself.
+
 > [!NOTE]
-> Settings and the download list are kept in the app's folder. When you move to a new version, copy `settings.json`,
-> `downloads.json` and the `torrents` folder to the new one.
+> Settings and the download list are kept in `%LocalAppData%\CengaverDM`. Data from versions before beta 5
+> is copied there on the first start.
 
 ## Browser extension
 
@@ -67,6 +70,8 @@ In Edge, install the extension from the [Edge Add-ons store](https://microsofted
 ## Privacy
 
 Performance records stay on your computer. Full addresses, credentials and file paths are not recorded. The browser extension has its own [privacy policy](PRIVACY.md).
+
+The installed app asks GitHub for a new version at start and once a day. You can turn this off in **Settings > About**.
 
 [Report a problem](../../issues) · [Extension privacy policy](PRIVACY.md) · [Third-party licences](THIRD_PARTY_NOTICES.md)
 

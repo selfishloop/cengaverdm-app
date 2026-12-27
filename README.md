@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Sürüm 0.6.0 beta 4" src="https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.6.0%20beta%204-257de0?style=for-the-badge"></a>
+  <a href="../../releases/latest"><img alt="Sürüm 0.6.0 beta 5" src="https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.6.0%20beta%205-257de0?style=for-the-badge"></a>
   <img alt="Windows 10 ve 11, 64 bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0a4a7a?style=for-the-badge">
   <img alt="Arayüz Türkçe ve İngilizce" src="https://img.shields.io/badge/aray%C3%BCz-T%C3%BCrk%C3%A7e%20%7C%20English-7a4dff?style=for-the-badge">
   <a href="https://microsoftedge.microsoft.com/addons/detail/cengaverdm-link-catcher/nhbgnjbdlamjbigifbcmodjfndcanbkc"><img alt="Edge Eklentileri mağazasında" src="https://img.shields.io/badge/Edge-eklentisi-0078d4?style=for-the-badge&logo=microsoftedge&logoColor=white"></a>
@@ -78,15 +78,18 @@ flowchart LR
 
 ## Kurulum
 
-1. [Son sürümden](../../releases/latest) `win-x64.zip` dosyasını indir ve bir klasöre çıkar.
-2. `CengaverDM.App.exe` dosyasını çalıştır. Başka bir şey kurman gerekmez; `yt-dlp` ve `ffmpeg` içinde gelir.
+1. [Son sürümden](../../releases/latest) `win-Setup.exe` ile biten dosyayı indir.
+2. Dosyayı çalıştır; uygulama kurulup açılır. Başka bir şey kurman gerekmez; `yt-dlp` ve `ffmpeg` içinde gelir.
 3. Tarayıcı eklentisi için: **Ayarlar > Tarayıcı > Eklentiyi kur**.
 
 Windows 10 (1809) ya da üstü, 64 bit gerekir. Uygulama imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir.
 
+Yeni sürüm çıkınca uygulama haber verir ve sen istersen kendini günceller. Kurmadan kullanmak için `win-x64.zip` dosyasını
+bir klasöre çıkarıp `CengaverDM.App.exe` dosyasını aç; bu kopya kendini güncellemez.
+
 > [!NOTE]
-> Ayarlar ve indirme listesi uygulamanın klasöründe durur. Yeni sürüme geçerken `settings.json`,
-> `downloads.json` ve `torrents` klasörünü yeni klasöre kopyala.
+> Ayarlar ve indirme listesi `%LocalAppData%\CengaverDM` klasöründe durur. Beta 5'ten önceki sürümlerin
+> verileri ilk açılışta kendiliğinden buraya kopyalanır.
 
 ## Tarayıcı eklentisi
 
@@ -95,6 +98,8 @@ Edge'de eklentiyi [Edge Eklentileri mağazasından](https://microsoftedge.micros
 ## Gizlilik
 
 Performans kayıtları yalnızca bilgisayarında tutulur. Tam adresler, kimlik bilgileri ve dosya yolları kaydedilmez. Tarayıcı eklentisinin [gizlilik politikası](PRIVACY.md) ayrı sayfada.
+
+Kurulu uygulama açılışta ve günde bir kez GitHub'dan yeni sürüm olup olmadığına bakar. **Ayarlar > Hakkında** bölümünden kapatabilirsin.
 
 ## Daha fazlası
 
